@@ -82,7 +82,7 @@ export const campsite: CampsiteConfig = {
       { title: "Kategorie 2 & 3", text: "Plätze in paradiesischer Terrassen- und Randlage mit Stromanschluss – ideal für Zelte und Faltwägen.", image: { src: `${IMG}/camping_kategorie2.webp`, alt: "Stellplatz mit Wohnwagen und Vorzelt entlang der Zufahrt der Kategorie 2" } },
       { title: "220 terrassierte Plätze", text: "Auf 4 ha verteilt, von schattenspendenden Bäumen und Hecken umgeben – das schafft Privatsphäre und ein natürliches Ambiente.", image: { src: `${IMG}/camping_stellplatz.webp`, alt: "Wohnwagen mit Vorzelt auf grünem Stellplatz, umgeben von Bäumen" } },
       { title: "Zwei moderne Sanitärgebäude", text: "Moderne Sanitäranlagen mit Duschen, WCs, Waschmaschinen, Trockner, Infrarotkabine und barrierefreien Kabinen.", image: { src: `${IMG}/camping_sanitaer.webp`, alt: "Modernes, helles Sanitärgebäude mit roten Fliesen und Holzdecke" } },
-      { title: “Restaurant & Pizzeria”, text: "Traditionelle Hausmannskost und Pizza aus dem Holzofen – ACSI-ausgezeichnet als bestes Campingrestaurant Österreichs.", image: { src: `${IMG}/camping_restaurant.webp`, alt: “Kärntner Spezialitäten auf dem Tisch im Freien am Campingplatz” } },
+      { title: "Restaurant & Pizzeria", text: "Traditionelle Hausmannskost und Pizza aus dem Holzofen – ACSI-ausgezeichnet als bestes Campingrestaurant Österreichs.", image: { src: `${IMG}/camping_restaurant.webp`, alt: "Kärntner Spezialitäten auf dem Tisch im Freien am Campingplatz" } },
     ],
   },
 
